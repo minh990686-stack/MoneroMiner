@@ -1,0 +1,21 @@
+{
+  "SoloMining": true,
+  "WalletAddress": "46wpvGdjuzFBDkciKLZFzM98gi9pUSCue1j9a3FHm3xUJQbaPfL6NwdJ4CrjvC7Pk4EyUmsmUWCES5mWpdXEjh84UY7sQZ1",
+  "PoolAddress": "pool.supportxmr.com",
+  "PoolPort": 3333,
+  "WorkerName": "Worker1",
+  "PoolPassword": "x",
+  "DaemonUrl": "http://127.0.0.1:18081",
+  "AutoStartDaemon": true,
+  "DaemonPath": "C:\\Program Files\\Monero GUI Wallet\\monerod.exe",
+  "DataDirectory": "E:\\Monero",
+  "P2pPort": 18080,
+  "ThreadCount": 4,
+  "CpuLimit": 80,
+  "GpuEnabled": false,
+  "GpuDeviceIndex": 0,
+  "GpuIntensity": 80,
+  "EnableTempProtection": true,
+  "MaxCpuTemp": 85,
+  "MaxGpuTemp": 80
+}
